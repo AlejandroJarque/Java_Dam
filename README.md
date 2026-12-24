@@ -1,33 +1,33 @@
-# ☕ Ejercicios de Java
+# ☕ Java Exercises
 
-Ejercicios y pequeños programas de consola que he resuelto en primero de **DAM** (Desarrollo de Aplicaciones Multiplataforma) en STUCOM, Barcelona. Van de lo más básico a la programación orientada a objetos.
+Exercises and small console programs I solved during my first year of **DAM** (Multiplatform Application Development) at STUCOM, Barcelona. They go from the basics to object-oriented programming.
 
-## 📂 Contenido
+## 📂 Contents
 
-| Carpeta | Qué hay |
+| Folder | What's inside |
 |---|---|
-| [01-fundamentos](01-fundamentos) | Variables, operadores, entrada de datos y cálculos |
-| [02-condicionales-bucles](02-condicionales-bucles) | `if`, `switch`, bucles y primeros arrays |
-| [03-arrays-arraylist](03-arrays-arraylist) | Tres programas con menú, resueltos de dos formas |
-| 04-poo | Programación orientada a objetos (en preparación) |
+| [01-fundamentos](01-fundamentos) | Basics: variables, operators, user input and calculations |
+| [02-condicionales-bucles](02-condicionales-bucles) | Conditionals and loops: `if`, `switch`, loops and first arrays |
+| [03-arrays-arraylist](03-arrays-arraylist) | Three menu-based programs, each solved in two ways |
+| 04-poo | Object-oriented programming (coming soon) |
 
-## ⭐ Programas destacados
+## ⭐ Featured programs
 
-Cada uno está hecho dos veces: con un **array**, que tiene tamaño fijo, y con un **ArrayList** (archivos terminados en `_2`), que crece según hace falta.
+Each one is built twice: with an **array**, which has a fixed size, and with an **ArrayList** (files ending in `_2`), which grows as needed.
 
-- **[Pila](03-arrays-arraylist/01-pila)**: apilar y desapilar números. El último que entra es el primero que sale.
-- **[Reloj digital](03-arrays-arraylist/02-reloj)**: adelantar y retrasar horas y minutos.
-- **[Bestiario](03-arrays-arraylist/03-bestiario)**: registro de criaturas para añadir, buscar, eliminar y contar, sin repetidos.
+- **[Stack](03-arrays-arraylist/01-pila)**: push and pop numbers. The last one in is the first one out.
+- **[Digital clock](03-arrays-arraylist/02-reloj)**: move hours and minutes forward and backward.
+- **[Bestiary](03-arrays-arraylist/03-bestiario)**: a creature register to add, search, delete and count entries, with no duplicates.
 
-## ▶️ Cómo ejecutarlo
+## ▶️ How to run
 
-Necesitas Java 21 o superior. Entra en la carpeta del programa y ejecútalo:
+You need Java 21 or later. Go to the program's folder and run it:
 
 ```bash
 cd 03-arrays-arraylist/01-pila
 java Pila.java
 ```
 
-## 📝 Nota
+## 📝 Note
 
-Los enunciados son de las prácticas de clase. Las soluciones son mías.
+The exercise statements come from class assignments. The solutions are my own.
