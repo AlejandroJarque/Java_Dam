@@ -71,7 +71,7 @@ public class Shop {
                     shop.showSales();
                     break;
 
-                case 8:
+                case 10:
                     exit = true;
                     break;
             }
