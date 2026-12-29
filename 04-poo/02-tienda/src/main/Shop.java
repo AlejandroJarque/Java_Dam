@@ -100,19 +100,35 @@ public class Shop {
      * add a new product to inventory getting data from console
      */
     public void addProduct() {
+        boolean exist = false;
+
         if (isInventoryFull()) {
             System.out.println("No se pueden a\u00f1adir mas productos");
             return;
         }
+
         Scanner scanner = new Scanner(System.in);
         System.out.print("Nombre: ");
         String name = scanner.nextLine();
-        System.out.print("Precio mayorista: ");
-        double wholesalerPrice = scanner.nextDouble();
-        System.out.print("Stock: ");
-        int stock = scanner.nextInt();
 
-        addProduct(new Product(name, wholesalerPrice, true, stock));
+        for(int i = 0; i < inventory.length; i++){
+            if(inventory[i] != null && name.equalsIgnoreCase(inventory[i].getName())){
+                exist = true;
+                break;
+            }
+        }
+
+        if(exist) {
+            System.out.println("El producto ya esta registrado!");
+        }else {
+            System.out.print("Precio mayorista: ");
+            double wholesalerPrice = scanner.nextDouble();
+            System.out.print("Stock: ");
+            int stock = scanner.nextInt();
+            addProduct(new Product(name, wholesalerPrice, true, stock));
+            System.out.println("Producto registrado!");
+        }
+        
     }
 
     /**
