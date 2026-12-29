@@ -92,7 +92,8 @@ public class Shop {
      * show current total cash
      */
     private void showCash() {
-        System.out.println("Dinero actual: ");
+
+        System.out.println("Dinero actual: " + cash);
     }
 
     /**
