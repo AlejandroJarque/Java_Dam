@@ -31,6 +31,18 @@ javac *.java
 java Bank
 ```
 
+### 🛒 Shop
+
+**[Shop](04-poo/02-tienda)** is a console program to manage a small store: cash, inventory, stock and sales.
+
+It is a debugging assignment: my teacher provided a program with bugs and missing parts, and my job is to find and fix them. I work on each problem with its own issue, branch and pull request, as in a real project.
+
+```bash
+cd 04-poo/02-tienda/src
+javac main/Shop.java
+java main.Shop
+```
+
 ## ▶️ How to run
 
 You need Java 21 or later. Go to the program's folder and run it:
