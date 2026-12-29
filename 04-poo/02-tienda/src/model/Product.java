@@ -81,4 +81,8 @@ public class Product {
 		EXPIRATION_RATE = 0.2;
 		this.publicPrice = this.getPublicPrice() * EXPIRATION_RATE;
 	}
+
+	public String toString() {
+		return "Product [id= " + this.id + ", name= " + this.name + ", publicPrice= " + this.publicPrice + ", wholesalerPrice= " + this.wholesalerPrice + ", available= " + this.available + ", stock= " + this.stock + "]";
+	}
 }
