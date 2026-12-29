@@ -135,6 +135,7 @@ public class Shop {
      * add stock for a specific product
      */
     public void addStock() {
+        int finalStock = 0;
         Scanner scanner = new Scanner(System.in);
         System.out.print("Seleccione un nombre de producto: ");
         String name = scanner.next();
@@ -145,7 +146,8 @@ public class Shop {
             System.out.print("Seleccione la cantidad a a\u00f1adir: ");
             int stock = scanner.nextInt();
             // update stock product
-            product.setStock(stock);
+            finalStock = stock + product.getStock();
+            product.setStock(finalStock);
             System.out.println("El stock del producto " + name + " ha sido actualizado a " + product.getStock());
 
         } else {
